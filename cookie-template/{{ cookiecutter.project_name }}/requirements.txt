@@ -1,0 +1,7 @@
+# Documentation
+sphinx>=8.0.2
+furo>=2024.8.6
+sphinx-copybutton>=0.5.2
+livereload>=2.7.0
+# PDF builder
+rinohtype

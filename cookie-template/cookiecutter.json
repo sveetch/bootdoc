@@ -1,0 +1,15 @@
+{
+    "project_title": "Project name",
+    "project_name": "{{ cookiecutter.project_title.lower() | slugify }}",
+    "author_name": "Your name",
+
+    "_copy_without_render": [],
+
+    "_audit_kit_version": "0.1.0",
+
+    "__prompts__": {
+        "project_title": "Input your full project name:",
+        "project_name": "Module name:",
+        "author_name": "Author name:"
+    }
+}
